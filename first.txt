@@ -1,0 +1,10 @@
+this is practice to learn the git commands
+1. git config -global user.name "harish"
+2.git config -global user.email "harish427907296"
+3. git init
+4. git add .
+5. git commit -m "command to write"
+6. git remorte -v
+7. origin githum like 
+8. git branch -M main
+9. git push -u orginal main
